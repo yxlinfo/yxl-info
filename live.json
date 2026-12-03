@@ -1,1 +1,32 @@
-[]
+[
+    {
+        "name": "하랑짱",
+        "pos": "휴직",
+        "profile_image": "https://storage2.ygosu.com/?code=S696b61f365c0e3.11842146",
+        "title": "독감 진행중",
+        "viewers": 35,
+        "start_time": "2026-12-03T10:57:38.000Z",
+        "thumbnail": "https://liveimg.sooplive.com/h/299050009.webp",
+        "live_link": "https://play.sooplive.com/asy1218/299050009"
+    },
+    {
+        "name": "미로",
+        "pos": "인턴",
+        "profile_image": "https://storage2.ygosu.com/?code=S69f0a947083819.23416908",
+        "title": "[신입여캠] 치파오미로💖",
+        "viewers": 22,
+        "start_time": "2026-12-03T10:57:31.000Z",
+        "thumbnail": "https://liveimg.sooplive.com/h/299050003.webp",
+        "live_link": "https://play.sooplive.com/fhwm0602/299050003"
+    },
+    {
+        "name": "너의멜로디",
+        "pos": "비서실장",
+        "profile_image": "https://storage2.ygosu.com/?code=S69cb6c7203b578.77318633",
+        "title": "12월 로디의 산타를 찾슴니다",
+        "viewers": 37,
+        "start_time": "2026-12-03T11:03:14.000Z",
+        "thumbnail": "https://liveimg.sooplive.com/h/299050527.webp",
+        "live_link": "https://play.sooplive.com/meldoy777/299050527"
+    }
+]

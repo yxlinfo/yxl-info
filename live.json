@@ -1,32 +1,22 @@
 [
     {
-        "name": "하랑짱",
-        "pos": "휴직",
-        "profile_image": "https://storage2.ygosu.com/?code=S696b61f365c0e3.11842146",
-        "title": "다들모행?",
-        "viewers": 31,
-        "start_time": "2026-12-26T11:50:10.000Z",
-        "thumbnail": "https://liveimg.sooplive.com/h/299587703.webp",
-        "live_link": "https://play.sooplive.com/asy1218/299587703"
-    },
-    {
-        "name": "너의멜로디",
-        "pos": "비서실장",
-        "profile_image": "https://storage2.ygosu.com/?code=S69cb6c7203b578.77318633",
-        "title": "송-----강 열혈 오신날 ㅅㅅㅅㅅ",
-        "viewers": 43,
-        "start_time": "2026-12-26T08:40:21.000Z",
-        "thumbnail": "https://liveimg.sooplive.com/h/299581907.webp",
-        "live_link": "https://play.sooplive.com/meldoy777/299581907"
-    },
-    {
         "name": "꺼니",
         "pos": "웨이터",
         "profile_image": "https://storage2.ygosu.com/?code=S69f0a951064842.70871652",
-        "title": "[TT컴퍼니] 안녕하세여!",
-        "viewers": 24,
+        "title": "[TT컴퍼니] 다시보기 x 궁금한거랑 하고 싶은말 다 하세요!",
+        "viewers": 47,
         "start_time": "2026-12-26T12:59:54.000Z",
         "thumbnail": "https://liveimg.sooplive.com/h/299589807.webp",
         "live_link": "https://play.sooplive.com/callgg/299589807"
+    },
+    {
+        "name": "김푸",
+        "pos": "웨이터",
+        "profile_image": "https://storage2.ygosu.com/?code=S69f0a94dc072d2.06945517",
+        "title": "[판타지유]",
+        "viewers": 62,
+        "start_time": "2026-12-26T13:37:59.000Z",
+        "thumbnail": "https://liveimg.sooplive.com/h/299590821.webp",
+        "live_link": "https://play.sooplive.com/kimpooh0707/299590821"
     }
 ]
